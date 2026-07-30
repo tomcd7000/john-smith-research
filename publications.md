@@ -24,7 +24,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   
   <div class="links">
     <a href="https://openreview.net/forum?id=example123" class="btn" target="_blank">📄 OpenReview</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+    <a href="https://github.com/mohsin-mus/ipsum-lorem-all-you-need" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
   </div>
 </div>
 
