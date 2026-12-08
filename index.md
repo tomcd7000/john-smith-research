@@ -12,34 +12,34 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ## Recent Publications 🎓
 
-### 2026
+### 2025
 
 **🔥 "Ipsum Lorem is all you need"**  
-<i>Proceedings of the Conference on Machine Learning (COML 2026)</i>  
+<i>Proceedings of the Conference on Machine Learning (COML 2025)</i>  
 <br><strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
-<br><strong>Top 1% of submissions!</strong>  
-[🔗 OpenReview Link](https://openreview.net/forum?id=example123)  
-*Oral presentation selected from 120 oral presentations out of 120 submissions.*  
-**Presentation dates:** 2026-08-27, 2026-08-28, or 2026-08-29  
+<br><strong>Top ~1% of submissions (120 oral presentations selected)</strong>  
+[🔗 OpenReview Link](https://openreview.net/forum?id=example123) | [💻 GitHub Code](https://github.com/magmathrushforce/ipsum-lorem-all-you-need)  
+*Oral presentation selected from 120 oral presentations out of ~12,000 submissions.*  
+**Presentation dates:** 2026-01-25, 2026-01-26, or 2026-01-27  
 **Location:** In-person only  
+**Camera-ready deadline:** 2025-12-16 at 11:59 PM AoE
 
 **"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"**  
-<i>Proceedings of the Conference on Artificial Intelligence (COAI 2026)</i>  
-<br><strong>Status: ✅ CAMERA-READY SUBMISSION REQUIRED</strong>  
-<br><strong>Deadline: 2026-07-14 at 11:59 PM AOE</strong>  
-*Camera-ready version due with LaTeX template requirements*
-
-### 2025
+<i>Proceedings of the Conference on Artificial Intelligence (COAI 2025)</i>  
+<br><strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
+<br><strong>Deadline: 2025-12-12 at 11:59 PM AOE</strong>  
+*Camera-ready version due with LaTeX template requirements*  
+**Code:** Coming Soon
 
 **"Advanced Deep Learning Architectures for Natural Language Processing"**  
 <i>Journal of Machine Learning Research, Vol. 42</i>  
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.12345) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.12345) | 💻 GitHub Code: Coming Soon
 
 **"Efficient Training Methods for Transformer Models"**  
 <i>NeurIPS 2025 Conference</i>  
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.67890) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.67890) | 💻 GitHub Code: Coming Soon
 
 ---
 
@@ -55,16 +55,17 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ### Binary Search on Facets and Its Surgery: the Crochet Study
 *Progressive Longitudinal Design*  
-📊 **Status:** In Review  
+📊 **Status:** ✅ ACCEPTED - COLM 2025 (Conference on Language Modeling)  
 📅 **Start Date:** 2026-07-03  
-💻 **Code:** [GitHub Repository](https://github.com/yourusername/your-repo)  
+⏳ **Camera-Ready Deadline:** 2025-12-10 at 11:59 PM AOE  
+💻 **Code:** Coming Soon  
 📄 **Preprint:** [arXiv Link](https://arxiv.org/abs/your-paper)
 
 ### Quantumboost
 *Deep Reinforcement Learning with Quantum LLMs*  
 ⚡ **Status:** Under Development  
 🔬 **Focus:** Quantum-enhanced reinforcement learning algorithms  
-💻 **Repository:** [GitHub Link](https://github.com/yourusername/quantum-llm-repo)
+💻 **Repository:** Coming Soon
 
 ---
 
@@ -89,16 +90,16 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ## News & Updates 📢
 
-- **July 2026:** 🏆 Won the Researcher of the Year Award!
-- **July 2026:** 🎉 Paper selected for oral presentation at COML 2026
-- **July 2026:** 📝 Camera-ready instructions received for COAI 2026 paper
+- **December 2025:** 🎉 Paper "Ipsum Lorem is all you need" accepted for an oral presentation at COML 2025
+- **December 2025:** 📝 Camera-ready instructions received for the COAI 2025 paper "Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"
+- **December 2025:** 📝 COLM 2025 camera-ready submission portal opened for "Binary Search on Facets and Its Surgery: the Crochet Study"
 - **June 2026:** 🎓 Accepted as reviewer for LCFM 2026 conference
-- **Latest:** 🔔 ChatGPT Plus subscription renewal reminder
 
 ## Latest Achievements 🏆
 
-- **Researcher of the Year Award** (July 2026)
-- **Oral Presentation at COML 2026** (Top 1% selected)
+- **Oral Presentation at COML 2025** (Top ~1% selected)
+- **Paper accepted at COAI 2025**
+- **Paper accepted at COLM 2025**
 - **Multiple Conference Reviews** (LCFM 2026, COML 2026)
 - **New Collaborative Project** (Quantumboost initiative)
 
