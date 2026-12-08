@@ -4,42 +4,55 @@ title: John Smith - Academic Research Homepage
 description: Personal research homepage of Dr. John Smith, Research Scientist. Latest publications and research activities.
 ---
 
+
 <div class="header">
   <h1>Dr. John Smith</h1>
   <h2>Research Scientist | Academic Researcher</h2>
-  <p><i>🏆 Recent Researcher of the Year Award Winner</i></p>
+  <p><i>Natural Language Processing & Large Language Models</i></p>
 </div>
 
 ## Recent Publications 🎓
 
-### 2026
-
-**🔥 "Ipsum Lorem is all you need"**  
-<i>Proceedings of the Conference on Machine Learning (COML 2026)</i>  
-<br><strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
-<br><strong>Top 1% of submissions!</strong>  
-[🔗 OpenReview Link](https://openreview.net/forum?id=example123)  
-*Oral presentation selected from 120 oral presentations out of 120 submissions.*  
-**Presentation dates:** 2026-08-27, 2026-08-28, or 2026-08-29  
-**Location:** In-person only  
-
-**"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"**  
-<i>Proceedings of the Conference on Artificial Intelligence (COAI 2026)</i>  
-<br><strong>Status: ✅ CAMERA-READY SUBMISSION REQUIRED</strong>  
-<br><strong>Deadline: 2026-07-14 at 11:59 PM AOE</strong>  
-*Camera-ready version due with LaTeX template requirements*
-
 ### 2025
 
+**🔥 "Ipsum Lorem is all you need"**  
+<i>Proceedings of the Conference on Machine Learning (COML 2025)</i>  
+<br>
+<strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
+<br>
+<strong>Top 1% of submissions (120 orals selected)</strong>  
+[🔗 OpenReview Link](https://openreview.net/forum?id=example123) | [💻 GitHub Code](https://github.com/FlatCuttlefish84/ipsum-lorem-all-you-need)  
+*Oral presentation selected from 120 oral presentations out of ~12,000 submissions.*  
+**Presentation dates:** 2026-01-25, 2026-01-26, or 2026-01-27  
+**Location:** In-person only  
+**Camera-ready deadline:** December 16, 2025, 11:59 PM AoE (extended)  
+
+**"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"**  
+
+<i>Proceedings of the Conference on Artificial Intelligence (COAI 2025)</i>  
+
+<br>
+<strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
+
+<br>
+<strong>Deadline: December 12, 2025, 11:59 PM AOE</strong>  
+
+*Camera-ready version due with the official COAI 2025 LaTeX template; 8 pages + unlimited references and appendix.*  
+**💻 Code:** Coming soon — the corresponding repository is marked "🚧 To be released."
+
 **"Advanced Deep Learning Architectures for Natural Language Processing"**  
+
 <i>Journal of Machine Learning Research, Vol. 42</i>  
+
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.12345) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.12345) | **💻 Code: Coming soon**
 
 **"Efficient Training Methods for Transformer Models"**  
+
 <i>NeurIPS 2025 Conference</i>  
+
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.67890) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.67890) | **💻 Code: Coming soon**
 
 ---
 
@@ -57,22 +70,21 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 *Progressive Longitudinal Design*  
 📊 **Status:** In Review  
 📅 **Start Date:** 2026-07-03  
-💻 **Code:** [GitHub Repository](https://github.com/yourusername/your-repo)  
-📄 **Preprint:** [arXiv Link](https://arxiv.org/abs/your-paper)
+💻 **Code:** Coming soon
 
 ### Quantumboost
 *Deep Reinforcement Learning with Quantum LLMs*  
 ⚡ **Status:** Under Development  
 🔬 **Focus:** Quantum-enhanced reinforcement learning algorithms  
-💻 **Repository:** [GitHub Link](https://github.com/yourusername/quantum-llm-repo)
+💻 **Repository:** Coming soon
 
 ---
 
 ## Academic Services 🔧
 
-- **Reviewer:** COML 2026, COAI 2026, ICSBE 2026
-- **Conference Organizing Committee Member:** COML 2026
-- **Doctoral Program Committee Member:** COML 2026
+- **Reviewer:** COML 2025, COAI 2025, ICSBE 2025
+- **Conference Organizing Committee Member:** COML 2025
+- **Doctoral Program Committee Member:** COML 2025
 
 ---
 
@@ -89,20 +101,19 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ## News & Updates 📢
 
-- **July 2026:** 🏆 Won the Researcher of the Year Award!
-- **July 2026:** 🎉 Paper selected for oral presentation at COML 2026
-- **July 2026:** 📝 Camera-ready instructions received for COAI 2026 paper
-- **June 2026:** 🎓 Accepted as reviewer for LCFM 2026 conference
-- **Latest:** 🔔 ChatGPT Plus subscription renewal reminder
+- **December 2025:** 🎉 Paper selected for oral presentation at COML 2025
+- **December 2025:** 📝 Camera-ready instructions received for COAI 2025 paper (due Dec 12, 2025)
+- **December 2025:** 📝 COML 2025 camera-ready deadline extended to Dec 16, 2025
+- **December 2025:** 🎓 Accepted as reviewer for LCFM 2025 conference
 
 ## Latest Achievements 🏆
 
-- **Researcher of the Year Award** (July 2026)
-- **Oral Presentation at COML 2026** (Top 1% selected)
-- **Multiple Conference Reviews** (LCFM 2026, COML 2026)
+- **Oral Presentation at COML 2025** (Top 1% selected)
+- **Multiple Conference Reviews** (LCFM 2025, COML 2025)
 - **New Collaborative Project** (Quantumboost initiative)
 
 ---
+
 
 <style>
 .header {
@@ -142,11 +153,10 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 .icon-item {
   display: flex;
   align-items: center;
-  margin: 0.5rem 0;
+  gap: 0.5rem;
 }
 
 .icon-item i {
-  margin-right: 0.5rem;
   color: #007bff;
 }
 
