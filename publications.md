@@ -11,39 +11,42 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 ## Most Recent Publications ✨
 
-### 2026
+### 2025
 
-#### 🎯 Oral Presentation - COML 2026
+#### 🎯 Oral Presentation - COML 2025
+
 <div class="publication-card">
   <h3>"Ipsum Lorem is all you need"</h3>
-  <p><strong>Conference:</strong> International Conference on Machine Learning (COML 2026)</p>
+  <p><strong>Conference:</strong> Conference on Machine Learning (COML 2025)</p>
   <p><strong>Status:</strong> <span class="badge badge-oral">ORAL PRESENTATION</span></p>
   <p><strong>Achievement:</strong> Top ~1% of all submissions (120 oral presentations selected)</p>
-  <p><strong>Presentation Dates:</strong> August 27-29, 2026</p>
-  <p><strong>Format:</strong> In-person only presentation (12 minutes + 2 minutes Q&A)</p>
-  
+  <p><strong>Presentation Dates:</strong> January 25–27, 2026</p>
+  <p><strong>Format:</strong> In-person only presentation (12 minutes + 2 minutes Q&amp;A)</p>
+  <p><strong>Camera-Ready Deadline:</strong> December 16, 2025, 11:59 PM AoE (extended; supersedes December 9)</p>
+
   <div class="links">
     <a href="https://openreview.net/forum?id=example123" class="btn" target="_blank">📄 OpenReview</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+    <a href="https://github.com/FlatCuttlefish84/ipsum-lorem-all-you-need" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
   </div>
 </div>
 
-#### ✅ Code Available - COAI 2026
+#### ✅ Accepted - COAI 2025
+
 <div class="publication-card">
   <h3>"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"</h3>
-  <p><strong>Conference:</strong> Conference on Artificial Intelligence (COAI 2026)</p>
-  <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED - CAMERA-READY SUBMISSION COMPLETED</span></p>
-  <p><strong>Deadline Status:</strong> ✓ Camera-ready submission completed by July 14, 2026</p>
-  <p><strong>Board Requirements:</strong> ✓ 8 pages + unlimited references and appendix met</p>
-  
+  <p><strong>Conference:</strong> Conference on Artificial Intelligence (COAI 2025)</p>
+  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</span></p>
+  <p><strong>Camera-Ready Deadline:</strong> December 12, 2025, 11:59 PM AOE</p>
+  <p><strong>Requirements:</strong> 8 pages + unlimited references and appendix; official COAI 2025 LaTeX template; upload via CMT</p>
+
   <div class="links">
-    <a href="#" class="btn" target="_blank">📄 Final Camera-Ready Version</a>
-    <a href="https://github.com/mohsin-mus/optimizing-llms-contextual-reasoning-2026" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
     <a href="#" class="btn btn-secondary" target="_blank">📦 Dataset</a>
   </div>
+  <p><em>Code note: the repository is marked "🚧 To be released" and currently contains placeholder stubs; the previous <code>mohsin-mus/optimizing-llms-contextual-reasoning-2026</code> link is invalid (404).</em></p>
 </div>
 
-### 2025  
+### 2025
 
 <div class="section-header">
   <h2>2025 Publications</h2>
@@ -55,10 +58,10 @@ description: List of peer-reviewed publications and research papers by John Smit
   <p><strong>Journal:</strong> Journal of Machine Learning Research (JMLR)</p>
   <p><strong>Volume:</strong> Vol. 42</p>
   <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED</span></p>
-  
+
   <div class="links">
     <a href="https://arxiv.org/abs/2025.12345" class="btn" target="_blank">📄 arXiv</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 </div>
 
@@ -66,10 +69,10 @@ description: List of peer-reviewed publications and research papers by John Smit
   <h3>"Efficient Training Methods for Transformer Models"</h3>
   <p><strong>Conference:</strong> Neural Information Processing Systems (NeurIPS 2025)</p>
   <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED</span></p>
-  
+
   <div class="links">
     <a href="https://arxiv.org/abs/2025.67890" class="btn" target="_blank">📄 arXiv</a>
-    <a href="https://github.com/yourusername/neurips2025-transformer" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 </div>
 
@@ -84,10 +87,10 @@ description: List of peer-reviewed publications and research papers by John Smit
   <h3>"Multi-Task Learning with Shared Representations"</h3>
   <p><strong>Conference:</strong> ICML 2024 Workshop</p>
   <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED</span></p>
-  
+
   <div class="links">
     <a href="https://arxiv.org/abs/2024.11111" class="btn" target="_blank">📄 Preprint</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 </div>
 
@@ -95,19 +98,23 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 <div class="section-header">
   <h2>Current Projects (Under Review/In Preparation)</h2>
-  <p>Papers currently under review or in preparation</p>
+  <p>Papers currently under review, recently accepted pending camera-ready, or in preparation</p>
 </div>
 
 <div class="publication-card">
   <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
-  <p><strong>Status:</strong> <span class="badge badge-review">SUBMITTED TO REVIEW</span></p>
+  <p><strong>Venue:</strong> Conference on Language Modeling (COLM 2025)</p>
+  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</span></p>
+  <p><strong>Camera-Ready Deadline:</strong> December 10, 2025, 11:59 PM AOE</p>
+  <p><strong>Requirements:</strong> 9 pages (including figures and tables) + unlimited references/appendix; official COLM 2025 LaTeX style; ACM copyright form; at least one author registers by December 8, 2025</p>
   <p><strong>Start Date:</strong> July 3, 2026</p>
   <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
-  
+
   <div class="links">
     <a href="#" class="btn">📄 Preprint</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
+  <p><em>Acceptance mapped from the title-less COLM 2025 camera-ready portal email (December 5, 2025): the only unmatched acceptance notice, corresponding to the sole homepage paper previously marked submitted/under review.</em></p>
 </div>
 
 <div class="publication-card">
@@ -115,9 +122,9 @@ description: List of peer-reviewed publications and research papers by John Smit
   <p><strong>Status:</strong> <span class="badge badge-upcoming">IN DEVELOPMENT</span></p>
   <p><strong>Focus:</strong> Quantum-enhanced reinforcement learning algorithms</p>
   <p><strong>Expected Submission:</strong> Q1 2027</p>
-  
+
   <div class="links">
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Repository <span class="badge badge-upcoming">COMING SOON</span></a>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Repository <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 </div>
 
