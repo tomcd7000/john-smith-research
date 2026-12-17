@@ -5,45 +5,44 @@ description: List of peer-reviewed publications and research papers by John Smit
 ---
 
 <div class="header">
-  <h1>Publications & Research Papers</h1>
+  <h1>Publications &amp; Research Papers</h1>
   <p>Sorted by recent publications with links to code and datasets</p>
 </div>
 
 ## Most Recent Publications ✨
 
-### 2026
+### 2025
 
-#### 🎯 Oral Presentation - COML 2026
+#### 🎯 Oral Presentation - COML 2025
+
 <div class="publication-card">
   <h3>"Ipsum Lorem is all you need"</h3>
-  <p><strong>Conference:</strong> International Conference on Machine Learning (COML 2026)</p>
+  <p><strong>Conference:</strong> International Conference on Machine Learning (COML 2025)</p>
   <p><strong>Status:</strong> <span class="badge badge-oral">ORAL PRESENTATION</span></p>
   <p><strong>Achievement:</strong> Top ~1% of all submissions (120 oral presentations selected)</p>
-  <p><strong>Presentation Dates:</strong> August 27-29, 2026</p>
-  <p><strong>Format:</strong> In-person only presentation (12 minutes + 2 minutes Q&A)</p>
+  <p><strong>Presentation Dates:</strong> January 25-27, 2026</p>
+  <p><strong>Format:</strong> In-person only presentation (12 minutes + 2 minutes Q&amp;A)</p>
   
   <div class="links">
     <a href="https://openreview.net/forum?id=example123" class="btn" target="_blank">📄 OpenReview</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+    <a href="https://github.com/moshakraft/ipsum-lorem-all-you-need" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
   </div>
 </div>
 
-#### ✅ Code Available - COAI 2026
+#### ✅ Accepted - COAI 2025
+
 <div class="publication-card">
   <h3>"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"</h3>
-  <p><strong>Conference:</strong> Conference on Artificial Intelligence (COAI 2026)</p>
-  <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED - CAMERA-READY SUBMISSION COMPLETED</span></p>
-  <p><strong>Deadline Status:</strong> ✓ Camera-ready submission completed by July 14, 2026</p>
-  <p><strong>Board Requirements:</strong> ✓ 8 pages + unlimited references and appendix met</p>
+  <p><strong>Conference:</strong> Conference on Artificial Intelligence (COAI 2025)</p>
+  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</span></p>
+  <p><strong>Camera-Ready Deadline:</strong> December 12, 2025, 11:59 PM AOE</p>
+  <p><strong>Requirements:</strong> 8 pages + unlimited references and appendix; COAI 2025 LaTeX template; submit via CMT</p>
   
   <div class="links">
-    <a href="#" class="btn" target="_blank">📄 Final Camera-Ready Version</a>
-    <a href="https://github.com/mohsin-mus/optimizing-llms-contextual-reasoning-2026" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
     <a href="#" class="btn btn-secondary" target="_blank">📦 Dataset</a>
   </div>
 </div>
-
-### 2025  
 
 <div class="section-header">
   <h2>2025 Publications</h2>
@@ -58,7 +57,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   
   <div class="links">
     <a href="https://arxiv.org/abs/2025.12345" class="btn" target="_blank">📄 arXiv</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
 </div>
 
@@ -69,7 +68,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   
   <div class="links">
     <a href="https://arxiv.org/abs/2025.67890" class="btn" target="_blank">📄 arXiv</a>
-    <a href="https://github.com/yourusername/neurips2025-transformer" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
 </div>
 
@@ -87,11 +86,11 @@ description: List of peer-reviewed publications and research papers by John Smit
   
   <div class="links">
     <a href="https://arxiv.org/abs/2024.11111" class="btn" target="_blank">📄 Preprint</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
 </div>
 
-### Under Review & In Preparation 📋
+### Under Review &amp; In Preparation 📋
 
 <div class="section-header">
   <h2>Current Projects (Under Review/In Preparation)</h2>

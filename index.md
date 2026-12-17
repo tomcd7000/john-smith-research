@@ -12,34 +12,33 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ## Recent Publications 🎓
 
-### 2026
+### 2025
 
 **🔥 "Ipsum Lorem is all you need"**  
-<i>Proceedings of the Conference on Machine Learning (COML 2026)</i>  
+<i>Proceedings of the Conference on Machine Learning (COML 2025)</i>  
 <br><strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
 <br><strong>Top 1% of submissions!</strong>  
-[🔗 OpenReview Link](https://openreview.net/forum?id=example123)  
-*Oral presentation selected from 120 oral presentations out of 120 submissions.*  
-**Presentation dates:** 2026-08-27, 2026-08-28, or 2026-08-29  
+[🔗 OpenReview Link](https://openreview.net/forum?id=example123) | [💻 GitHub Code](https://github.com/moshakraft/ipsum-lorem-all-you-need)  
+*Oral presentation selected: 120 orals out of all submissions (top ~1%).*  
+**Presentation dates:** 2026-01-25, 2026-01-26, or 2026-01-27  
 **Location:** In-person only  
 
 **"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"**  
-<i>Proceedings of the Conference on Artificial Intelligence (COAI 2026)</i>  
-<br><strong>Status: ✅ CAMERA-READY SUBMISSION REQUIRED</strong>  
-<br><strong>Deadline: 2026-07-14 at 11:59 PM AOE</strong>  
-*Camera-ready version due with LaTeX template requirements*
-
-### 2025
+<i>Proceedings of the Conference on Artificial Intelligence (COAI 2025)</i>  
+<br><strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
+<br><strong>Camera-ready deadline: 2025-12-12 at 11:59 PM AOE</strong>  
+*8 pages + unlimited references and appendix; COAI 2025 LaTeX template; submit via CMT.*  
+💻 **Code:** Coming Soon (no released repository yet)
 
 **"Advanced Deep Learning Architectures for Natural Language Processing"**  
 <i>Journal of Machine Learning Research, Vol. 42</i>  
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.12345) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.12345) | 💻 **Code:** Coming Soon
 
 **"Efficient Training Methods for Transformer Models"**  
 <i>NeurIPS 2025 Conference</i>  
 <br>Status: Published  
-[📄 PDF](https://arxiv.org/abs/2025.67890) | [💻 GitHub Code](https://github.com/yourusername/your-repo)
+[📄 PDF](https://arxiv.org/abs/2025.67890) | 💻 **Code:** Coming Soon
 
 ---
 
@@ -89,16 +88,15 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ## News & Updates 📢
 
-- **July 2026:** 🏆 Won the Researcher of the Year Award!
-- **July 2026:** 🎉 Paper selected for oral presentation at COML 2026
-- **July 2026:** 📝 Camera-ready instructions received for COAI 2026 paper
+- **December 2025:** 🎉 Paper selected for oral presentation at COML 2025
+- **December 2025:** 📝 Camera-ready instructions received for COAI 2025 paper
 - **June 2026:** 🎓 Accepted as reviewer for LCFM 2026 conference
 - **Latest:** 🔔 ChatGPT Plus subscription renewal reminder
 
 ## Latest Achievements 🏆
 
 - **Researcher of the Year Award** (July 2026)
-- **Oral Presentation at COML 2026** (Top 1% selected)
+- **Oral Presentation at COML 2025** (Top 1% selected)
 - **Multiple Conference Reviews** (LCFM 2026, COML 2026)
 - **New Collaborative Project** (Quantumboost initiative)
 
